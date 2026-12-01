@@ -1,3 +1,5 @@
+import { Section3props } from "./section3props";
+
 export const Section3 = () => {
   return (
     <section className="flex flex-col gap-[40]">
@@ -6,102 +8,38 @@ export const Section3 = () => {
         <p className="text-[#444748] text-[11px] pt-[9]">4 READINGS</p>
       </div>
       <div className="flex gap-[32]">
-        <div className="max-w-[272]">
-          <div>
-            <img className="pb-[16]" src="./section3a.jpg" alt="" />
-          </div>
-          <div>
-            <p className="text-[11px] text-[#444748] pb-[8]">DESIGN · 5 MIN</p>
-          </div>
-          <div className="max-w-[272]">
-            <p className="text-[22px] text-[#1C1C17] pb-[8]">
-              On Deliberate Slowness in Modern Craftsmanship
-            </p>
-          </div>
-          <div>
-            <div className="pb-[16]">
-              <p className="text-[#444748] text-[14px]">
-                Why the refusal to accelerate manual precision yields objects
-                that age with…
-              </p>
-            </div>
-          </div>
-          <div>
-            <p className="text-[#444748] text-[11px]">ELENA ROSTOVA</p>
-          </div>
-        </div>
-        <div className="max-w-[272]">
-          <div>
-            <img className="pb-[16]" src="./section3b.jpg" alt="" />
-          </div>
-          <div>
-            <p className="text-[11px] text-[#444748] pb-[8]">CULTURE · 8 MIN</p>
-          </div>
-          <div className="max-w-[272]">
-            <p className="text-[22px] text-[#1C1C17] pb-[8]">
-              The Ephemeral Nature of Digital Archives
-            </p>
-          </div>
-          <div>
-            <div className="pb-[16]">
-              <p className="text-[#444748] text-[14px]">
-                Examining bit rot, ephemeral storage clouds, and our delicate
-                collective…
-              </p>
-            </div>
-          </div>
-          <div>
-            <p className="text-[#444748] text-[11px]">MARC CHEN</p>
-          </div>
-        </div>
-        <div className="max-w-[272]">
-          <div>
-            <img className="pb-[16]" src="section3c.jpg" alt="" />
-          </div>
-          <div>
-            <p className="text-[11px] text-[#444748] pb-[8]">VISUALS · 4 MIN</p>
-          </div>
-          <div className="max-w-[272]">
-            <p className="text-[22px] text-[#1C1C17] pb-[8]">
-              Typography as Ambient Atmosphere
-            </p>
-          </div>
-          <div>
-            <div className="pb-[16]">
-              <p className="text-[#444748] text-[14px]">
-                How kerning, ligature weight, and leading construct the
-                subconscious acoustic…
-              </p>
-            </div>
-          </div>
-          <div>
-            <p className="text-[#444748] text-[11px]">ARIA LINDQVIST</p>
-          </div>
-        </div>
-        <div className="max-w-[272]">
-          <div>
-            <img className="pb-[16]" src="./section3d.jpg" alt="" />
-          </div>
-          <div>
-            <p className="text-[11px] text-[#444748] pb-[8]">TRAVEL · 6 MIN</p>
-          </div>
-          <div className="max-w-[272]">
-            <p className="text-[22px] text-[#1C1C17] pb-[8]">
-              Notes from a Hillside Studio in Kyoto
-            </p>
-          </div>
-          <div>
-            <div className="pb-[16]">
-              <p className="text-[#444748] text-[14px]">
-                Reflections on timber joints, rainfall rhythm on copper gutters,
-                and finding…
-              </p>
-            </div>
-          </div>
-          <div>
-            <p className="text-[#444748] text-[11px]">JULIAN VANCE</p>
-          </div>
-        </div>
+        <Section3props
+          imgurl="./section3a.jpg"
+          garchig="DESIGN · 5 MIN"
+          title="On Deliberate Slowness in Modern Craftsmanship"
+          script="Why the refusal to accelerate manual
+          precision yields objects that age with…"
+          writer="ELENA ROSTOVA"
+        />
+        <Section3props
+          imgurl="./section3b.jpg"
+          garchig="CULTURE · 8 MIN"
+          title="The Ephemeral Nature of Digital Archives"
+          script="Examining bit rot, ephemeral storage clouds, and our delicate
+                collective…"
+          writer="MARC CHEN"
+        />
+        <Section3props
+          imgurl="./section3c.jpg"
+          garchig="VISUALS · 4 MIN"
+          title="Typography as Ambient Atmosphere"
+          script="How kerning, ligature weight, and leading construct the
+                subconscious acoustic…"
+          writer="ARIA LINDQVIST"
+        />
+        <Section3props
+          imgurl="./section3d.jpg"
+          garchig="TRAVEL · 6 MIN"
+          title="Notes from a Hillside Studio in Kyoto"
+          script="Reflections on timber joints, rainfall rhythm on copper gutters,
+                and finding…"
+          writer="JULIAN VANCE"
+        />
       </div>
     </section>
   );

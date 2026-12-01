@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="bg-[#ECE8E0] max-w-[1280]">
+    <div className="bg-[#ECE8E0] w-full">
       <Header />
       <Main />
       <Footer />

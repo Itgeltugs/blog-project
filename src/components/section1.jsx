@@ -1,6 +1,6 @@
 export const Section1 = () => {
   return (
-    <section className="flex justify-between items-start">
+    <section className="flex justify-between items-start max-w-7xl m-auto w-full">
       <div>
         <div>
           <div className="pb-[24] flex gap-[8] items-center">

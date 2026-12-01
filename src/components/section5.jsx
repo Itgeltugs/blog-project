@@ -1,6 +1,6 @@
 export const Section5 = () => {
   return (
-    <section className="flex flex-col justify-center items-center gap-[12] pt-[48]">
+    <section className="flex flex-col justify-center items-center gap-[12] pt-[48] max-w-7xl m-auto w-full">
       <p className="text-[#444748] text-[11px]">CORRESPONDENCE</p>
       <h2 className="text-[#1C1C17] text-[28px]">The Reading Dispatch</h2>
       <p className="text-[#444748] text-[14px] max-w-[430.8] text-center">

@@ -1,9 +1,9 @@
 export const Footer = () => {
   return (
-    <footer className="bg-[#F7F3EC] border-t border-[#ECE8E0]">
-      <div className="p-[48] flex flex-col gap-[48]">
-        <div className="border-b border-[#ECE8E0] flex gap-[24] pb-[28]">
-          <div className="max-w-[378]">
+    <footer className="bg-[#F7F3EC] border-t border-[#ECE8E0] ">
+      <div className="p-[48] flex flex-col gap-[48] max-w-7xl w-full m-auto">
+        <div className="border-b border-[#ECE8E0]  flex gap-[24] pb-[28]">
+          <div className="max-w-[378] ">
             <p className="text-[22px] text-[#1C1C17]">The Monograph</p>
             <p className="text-[14px] text-[#444748]">
               An independent editorial quarterly exploring long-form

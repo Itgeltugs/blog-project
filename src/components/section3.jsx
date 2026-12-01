@@ -2,12 +2,12 @@ import { Section3props } from "./section3props";
 
 export const Section3 = () => {
   return (
-    <section className="flex flex-col gap-[40]">
+    <section className="flex flex-col gap-[40] max-w-7xl m-auto w-full">
       <div className="flex justify-between items-start border-b border-[#ECE8E0]">
         <p className="text-[#1C1C17] text-[22px]">Curated Monographs</p>
         <p className="text-[#444748] text-[11px] pt-[9]">4 READINGS</p>
       </div>
-      <div className="flex gap-[32]">
+      <div className="flex justify-between max-w-7xl m-auto w-full">
         <Section3props
           imgurl="./section3a.jpg"
           garchig="DESIGN · 5 MIN"
